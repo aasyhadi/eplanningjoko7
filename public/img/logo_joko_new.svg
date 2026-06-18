@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="86" viewBox="0 0 360 86" fill="none">
+  <rect width="360" height="86" rx="12" fill="white"/>
+  <path d="M28 58V21h16c14 0 23 8 23 22 0 13-9 22-23 22h-8V51h8c6 0 10-3 10-8 0-6-4-9-10-9h-3v24H28z" fill="#0F76BD"/>
+  <path d="M55 65c17 0 29-11 29-28V21H70v17c0 9-5 14-15 14h-7v13h7z" fill="#13A66A"/>
+  <path d="M18 31h10v34H18V31z" fill="#13A66A"/>
+  <text x="98" y="38" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0F76BD">JOKO</text>
+  <text x="182" y="38" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#13A66A">PRIHATIN</text>
+  <text x="100" y="61" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#667085">E-PLANNING &amp; PENUGASAN STAF</text>
+</svg>
