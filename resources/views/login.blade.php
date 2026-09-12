@@ -35,7 +35,7 @@
             </div>
             <div class="col-md-6 login-right">
                 <div class="mb-4">
-                    <img src="{{ asset('img/logo_joko_new.svg') }}" alt="JOKOPRIHATIN.COM" style="width:220px;max-width:100%;margin-bottom:18px"><h2 class="fw-bold mb-1">Masuk Sistem</h2>
+                    <h2 class="fw-bold mb-1">Masuk Sistem</h2>
                     <div class="text-muted">Gunakan akun yang sudah didaftarkan administrator.</div>
                 </div>
 

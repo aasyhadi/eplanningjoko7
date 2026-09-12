@@ -8,7 +8,7 @@
 	<meta name="description" content="Aplikasi Rencana dan Program Kerja JKP">
 	<meta name="author" content="Bootlab">
 
-	<title>{{$pagetitle}} | JOKOPRIHATIN.COM</title>
+	<title>{{$pagetitle}} | SMART TASK MONITORING (STM)</title>
 
 	<link rel="canonical" href="pages-blank.html" />
 	<link rel="shortcut icon" href="{{ asset('img/logo_joko_new.svg') }}">

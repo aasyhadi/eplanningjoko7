@@ -28,7 +28,6 @@
 <div class="dashboard-v2">
     <div class="welcome-card-v2 mb-3">
         <div class="welcome-text">
-            <div class="welcome-kicker">JOKOPRIHATIN.COM</div>
             <h1>{{ $salam }}, {{ $namaUser }}</h1>
             <p>{{ $roleUser }} · Ringkasan pekerjaan dan layanan hari ini.</p>
             <div class="welcome-alert">
@@ -132,12 +131,7 @@
 
     @if(!($isPengguna ?? false))
     <div class="quick-action-card mb-3">
-        <div class="section-heading-v2">
-            <div>
-                <span>Akses Cepat</span>
-                <strong>Buka fitur utama tanpa mencari menu</strong>
-            </div>
-        </div>
+
         <div class="quick-action-grid">
             <a href="{{ url('penugasan-staf/create') }}"><i class="las la-plus-circle"></i><span>Buat Penugasan</span></a>
             <a href="{{ url('penugasan-staf/aktif') }}"><i class="las la-clipboard-list"></i><span>Monitoring</span></a>
@@ -148,7 +142,6 @@
     @endif
 
     <div class="attention-card-v2 mb-3">
-        <div class="attention-title"><i class="las la-exclamation-circle"></i><span>Perlu Perhatian</span></div>
         <div class="attention-list">
             <a href="{{ url('penugasan-staf/aktif?status=menunggu_verifikasi') }}"><strong>{{ number_format($totalMenungguVerifikasi ?? 0,0,',','.') }}</strong><span>Menunggu Verifikasi</span></a>
             <a href="{{ url('penugasan-staf/aktif?status=draft') }}"><strong>{{ number_format($totalBelumDelegasi ?? 0,0,',','.') }}</strong><span>Menunggu Delegasi</span></a>
