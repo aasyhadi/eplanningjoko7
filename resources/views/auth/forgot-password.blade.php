@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lupa Password | E-Planning</title>
+    <title>Lupa Password | STM</title>
     <link rel="stylesheet" href="{{ url('app/css/light.css') }}">
     <style>body{background:#f5f7fb}.box{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}.card{max-width:460px;width:100%;border:0;border-radius:18px;box-shadow:0 15px 45px rgba(31,45,61,.12)}</style>
 </head>

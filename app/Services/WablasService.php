@@ -30,7 +30,7 @@ class WablasService
             'tanggal_surat' => isset($penugasan->tanggal_surat) ? $penugasan->tanggal_surat : '-',
             'uraian' => isset($penugasan->uraian) ? $penugasan->uraian : '-',
             'link_detail' => ($penugasan && isset($penugasan->uuid)) ? url('penugasan-staf/view/'.$penugasan->uuid) : url('/'),
-            'nama_aplikasi' => config('app.name', 'E-Planning & Penugasan Staf')
+            'nama_aplikasi' => config('app.name', 'Penugasan Staf & Monitoring')
         );
         return self::sendToPegawai($penerima, 'surat_baru_superadmin', $vars, $penugasan, 'surat_baru_superadmin');
     }

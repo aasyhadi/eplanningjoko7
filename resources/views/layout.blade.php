@@ -30,7 +30,7 @@
 		<nav id="sidebar" class="sidebar">
 			<div class="sidebar-content js-simplebar">
 				<a class="sidebar-brand" href="{{ url('/') }}">
-                    <img src="{{ asset('img/logo_joko_new.svg') }}" alt="JOKOPRIHATIN.COM" class="d-inline-block align-top me-2">
+                    <img src="{{ asset('img/logo_joko_new.svg') }}" alt="STM" class="d-inline-block align-top me-2">
 
                 </a>
 				<ul class="sidebar-nav">

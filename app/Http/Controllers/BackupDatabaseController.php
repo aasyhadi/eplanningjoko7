@@ -60,7 +60,7 @@ class BackupDatabaseController extends Controller
     private function generateSqlDump()
     {
         $dbName = DB::getDatabaseName();
-        $output = "-- Backup Database ePlanning Joko\n";
+        $output = "-- Backup Database STM\n";
         $output .= "-- Database: `".$dbName."`\n";
         $output .= "-- Generated at: ".date('Y-m-d H:i:s')."\n\n";
         $output .= "SET NAMES utf8mb4;\nSET FOREIGN_KEY_CHECKS = 0;\n\n";

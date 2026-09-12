@@ -285,7 +285,7 @@ class BackupLengkapController extends Controller
     private function generateSqlDump()
     {
         $dbName = DB::getDatabaseName();
-        $output = "-- Backup Lengkap ePlanning Joko\n-- Database: `".$dbName."`\n-- Generated at: ".date('Y-m-d H:i:s')."\n\nSET NAMES utf8mb4;\nSET FOREIGN_KEY_CHECKS = 0;\n\n";
+        $output = "-- Backup Lengkap STM\n-- Database: `".$dbName."`\n-- Generated at: ".date('Y-m-d H:i:s')."\n\nSET NAMES utf8mb4;\nSET FOREIGN_KEY_CHECKS = 0;\n\n";
         $tables = DB::select('SHOW FULL TABLES WHERE Table_type = ?', array('BASE TABLE'));
         $tableKey = 'Tables_in_'.$dbName;
         foreach ($tables as $tableRow) {
